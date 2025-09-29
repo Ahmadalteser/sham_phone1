@@ -1,0 +1,52 @@
+[
+  {
+    "name": "NEXT_LOCALE",
+    "value": "ar",
+    "domain": "shamcash.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cw_conversation",
+    "value": "eyJhbGciOiJIUzI1NiJ9.eyJzb3VyY2VfaWQiOiIxMzNiMjk0Ny0yN2I2LTQxZmQtOWUxYy1hODY2YzBlZDVjMGYiLCJpbmJveF9pZCI6NjM2NTEsImV4cCI6MTc3MzY4MDI1MywiaWF0IjoxNzU4MTI4MjUzfQ.go576vh6ccfvVxgMDM9-Q51CQIs4Gg2rpp-cFNZQsgI",
+    "domain": "shamcash.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "forge",
+    "value": "3fdcdD/41bzMidxQ/seil0PcqlZYklZUjofKcsNT2FJeaEow0Ztg7g==.YWA2TgRd/djFYBvS",
+    "domain": "shamcash.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "authToken",
+    "value": "eyJhbGciOiJodHRwOi8vd3d3LnczLm9yZy8yMDAxLzA0L3htbGRzaWctbW9yZSNobWFjLXNoYTI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjExNzA4NDciLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOiJzZXNzaW9uIiwiaXNzIjoic2hhbWNhc2hhcGkiLCJhdWQiOiJ0ZXN0LmJva2xhLm1lIn0.VG6_sN5zFbIRi7kF4RgxvJ8vKzPMfUIqquzZWmyVXbE",
+    "domain": "shamcash.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "accessToken",
+    "value": "1ed0c2d5b7404938715aa224be21f156",
+    "domain": "shamcash.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  }
+]
